@@ -1,0 +1,23 @@
+{
+  "name": "家庭助理",
+  "appid": "__UNI__LIFEASST",
+  "description": "家庭生活助手：快乐家园、财务、健康、出行、日程、知识库与全球资讯",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "mp-weixin": {
+    "appid": "touristappid",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "devServer": {
+      "port": 5173,
+      "host": "0.0.0.0"
+    },
+    "title": "家庭助理"
+  }
+}

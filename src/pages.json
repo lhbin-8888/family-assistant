@@ -1,0 +1,21 @@
+{
+  "pages": [
+    { "path": "pages/index/index", "style": { "navigationBarTitleText": "家庭助理" } },
+    { "path": "pages/garden/index", "style": { "navigationBarTitleText": "快乐家园" } },
+    { "path": "pages/finance/list", "style": { "navigationBarTitleText": "家庭财务" } },
+    { "path": "pages/health/list", "style": { "navigationBarTitleText": "家庭健康" } },
+    { "path": "pages/travel/index", "style": { "navigationBarTitleText": "旅游出行" } },
+    { "path": "pages/schedule/list", "style": { "navigationBarTitleText": "家庭日程" } },
+    { "path": "pages/knowledge/index", "style": { "navigationBarTitleText": "家庭知识库" } },
+    { "path": "pages/news/index", "style": { "navigationBarTitleText": "全球资讯" } },
+    { "path": "pages/member/list", "style": { "navigationBarTitleText": "家庭成员" } },
+    { "path": "pages/weather/index", "style": { "navigationBarTitleText": "天气出行" } },
+    { "path": "pages/mine/index", "style": { "navigationBarTitleText": "我的" } }
+  ],
+  "globalStyle": {
+    "navigationBarBackgroundColor": "#ED7D31",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F6F7F9",
+    "enablePullDownRefresh": false
+  }
+}
